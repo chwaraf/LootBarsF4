@@ -1,0 +1,5 @@
+
+## Interface: 100105
+## Title: LootBarsF4 (Wrath)
+## Notes: Enables action bars, auto-loot, and binds /camp macro to F4 if possible.
+LootBarsF4.lua
